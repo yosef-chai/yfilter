@@ -2,13 +2,7 @@
 
 # Yfilter
 
-סינון תמונות חכם, מקומי ופרטי, לכל דפדפני Chromium ב-Windows.
-
-**האתר:** https://yfilter.pages.dev
-
-**הורדה:** [Yfilter-Setup.exe, הגרסה האחרונה](https://github.com/yosef-chai/yfilter/releases/latest/download/Yfilter-Setup.exe)
-
-המאגר הזה משמש רק להפצת קובצי ההתקנה. קוד המקור לא נמצא כאן.
+סינון תמונות חכם, מקומי ופרטי, לכל דפדפני Chromium ב-Windows..
 
 ## דרישות
 
