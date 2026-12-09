@@ -7,10 +7,10 @@
 
 **סינון תמונות חכם, מקומי ופרטי, לכל דפדפני Chromium ב-Windows**
 
-[![הגרסה האחרונה](https://img.shields.io/github/v/release/yosef-chai/yfilter?label=%D7%92%D7%A8%D7%A1%D7%94&color=1d4fae)](https://github.com/yosef-chai/yfilter/releases/latest)
-[![הורדות](https://img.shields.io/github/downloads/yosef-chai/yfilter/total?label=%D7%94%D7%95%D7%A8%D7%93%D7%95%D7%AA&color=2E63C9)](https://github.com/yosef-chai/yfilter/releases)
+[![Release](https://img.shields.io/github/v/release/yosef-chai/yfilter?label=release&color=1d4fae)](https://github.com/yosef-chai/yfilter/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/yosef-chai/yfilter/total?label=downloads&color=2E63C9)](https://github.com/yosef-chai/yfilter/releases)
 [![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)](#דרישות)
-[![רישיון: שימוש פרטי](https://img.shields.io/badge/%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A9%D7%99%D7%9E%D7%95%D7%A9%20%D7%A4%D7%A8%D7%98%D7%99-555)](#רישיון)
+[![License: personal use](https://img.shields.io/badge/license-personal%20use-555)](#רישיון)
 
 ### [⬇ הורדה ל-Windows](https://github.com/yosef-chai/yfilter/releases/latest/download/Yfilter-Setup.exe)
 
@@ -18,7 +18,7 @@
 
 </div>
 
-<div dir="rtl">
+<!-- בלי עטיפת dir="rtl" כאן: GitHub מזהה כיוון לכל פסקה בעצמו, ותיבות [!NOTE] לא מוצגות בתוך HTML -->
 
 Yfilter מטשטש תמונות לא הולמות בזמן אמת, בכל טאב ובכל דפדפן מבוסס Chromium שמותקן במחשב. הזיהוי רץ על המחשב עצמו, ושום תמונה לא נשלחת לרשת. ההגדרות, ההשהיה וההסרה נעולות בסיסמת מנהל.
 
@@ -85,8 +85,6 @@ Yfilter מטשטש תמונות לא הולמות בזמן אמת, בכל טאב
 © 2026 Yfilter. כל הזכויות שמורות.
 
 התוכנה ניתנת בחינם לשימוש פרטי בלבד. אין לשנות, להעתיק, להפיץ, לבצע הנדסה הפוכה או להשתמש בה לצורך מסחרי בלי אישור בכתב. התוכנה מסופקת כמו שהיא (AS IS), בלי אחריות מכל סוג.
-
-</div>
 
 ---
 
