@@ -14,7 +14,7 @@
 
 ### [⬇ הורדה ל-Windows](https://github.com/yosef-chai/yfilter/releases/latest/download/Yfilter-Setup.exe)
 
-[האתר](https://yfilter.pages.dev) · [כל הגרסאות](https://github.com/yosef-chai/yfilter/releases) · [מה חדש](CHANGELOG.md) · [שאלות נפוצות](https://yfilter.pages.dev/#faq)
+[האתר](https://yfilter.pages.dev) · [כל הגרסאות](https://github.com/yosef-chai/yfilter/releases) · [שאלות נפוצות](https://yfilter.pages.dev/#faq)
 
 </div>
 
@@ -93,7 +93,7 @@ Yfilter מטשטש תמונות לא הולמות בזמן אמת, בכל טאב
 
 **Yfilter** is a free, on-device image filter for every Chromium-based browser on Windows 10/11. Images are blurred by default and revealed only after a local detection model (GPU-accelerated via DirectML) approves them. No image ever leaves the computer. Settings, pausing and uninstalling are protected by an admin password.
 
-- **Download:** [Yfilter-Setup.exe](https://github.com/yosef-chai/yfilter/releases/latest/download/Yfilter-Setup.exe) · [All releases](https://github.com/yosef-chai/yfilter/releases) · [Changelog](CHANGELOG.md) · [Website](https://yfilter.pages.dev)
+- **Download:** [Yfilter-Setup.exe](https://github.com/yosef-chai/yfilter/releases/latest/download/Yfilter-Setup.exe) · [All releases](https://github.com/yosef-chai/yfilter/releases) · [Website](https://yfilter.pages.dev)
 - **Requirements:** Windows 10 or 11 (64-bit), a Chromium browser version 109 or later. A DirectX 12 GPU is recommended.
 - **SmartScreen:** the installer is not code-signed yet. Choose *More info* → *Run anyway*.
 - **Not a replacement** for a professional paid content-filtering service, and not under rabbinical supervision.
